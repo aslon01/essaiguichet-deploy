@@ -9,9 +9,9 @@ resources:
   - ../base
 images:
   - name: essaiguichet
-    newName: ghcr.io/nginx/nginx-unprivileged
-    newTag: 1.31.8-alpine
-    digest: sha256:16de44aff58d6a3906f4eb1499d930378b7f0fa96fdebc7d10962d2b2a4e794b
+    newName: ghcr.io/aslon01/essaiguichet
+    newTag: sha-4d4aede75bfc
+    digest: sha256:eb2af554d3a175657a3e9fa2c4c2e38cac422390c856dfc8b5bc5522ba8a340a
 patches:
   - target:
       kind: Ingress
